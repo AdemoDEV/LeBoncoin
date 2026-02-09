@@ -1,0 +1,11 @@
+{
+  "terminal.integrated.env.windows": {
+    "PYTHONPYCACHEPREFIX": "${workspaceFolder}\\.pycache"
+  },
+  "terminal.integrated.env.linux": {
+    "PYTHONPYCACHEPREFIX": "${workspaceFolder}/.pycache"
+  },
+  "terminal.integrated.env.osx": {
+    "PYTHONPYCACHEPREFIX": "${workspaceFolder}/.pycache"
+  }
+}
